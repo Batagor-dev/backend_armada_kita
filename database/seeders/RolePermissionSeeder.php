@@ -25,6 +25,9 @@ class RolePermissionSeeder extends Seeder
             'Article Category',
             'Article',
             'Setting',
+            'Brand',
+            'Vehicle Category',
+            'Vehicle',
         ];
 
         foreach ($permissiongroups as $permissiongroup) {
@@ -71,6 +74,18 @@ class RolePermissionSeeder extends Seeder
             'Setting Create-8',
             'Setting Update-8',
             'Setting Delete-8',
+            'Brand Access-9',
+            'Brand Create-9',
+            'Brand Update-9',
+            'Brand Delete-9',
+            'Vehicle Category Access-10',
+            'Vehicle Category Create-10',
+            'Vehicle Category Update-10',
+            'Vehicle Category Delete-10',
+            'Vehicle Access-11',
+            'Vehicle Create-11',
+            'Vehicle Update-11',
+            'Vehicle Delete-11',
         ];
 
         foreach ($permissions as $permission) {

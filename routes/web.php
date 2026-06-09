@@ -14,7 +14,7 @@ use Illuminate\Support\Facades\Route;
 */
 
 Route::get('/', function () {
-    return view('welcome.index');
+    return view('auth.login');
 })->name('home');
 
 // Route untuk memicu login Google
@@ -52,6 +52,12 @@ Route::middleware(['auth', 'verified'])->group(function () {
     Route::resource('/article', App\Http\Controllers\ArticleController::class)->parameters([
         'article' => 'article:slug',
     ]);
+
+    Route::resource('/brand', App\Http\Controllers\BrandController::class);
+
+    Route::resource('/vehicle_categories', App\Http\Controllers\VehicleCategoriesController::class);
+
+    Route::resource('/vehicle', App\Http\Controllers\VehiclesController::class);
 
     // Route::prefix('setting')->group(function () {
     //     Route::get('/',[App\Http\Controllers\SettingController::class, 'index'])->name('setting.index');

@@ -60,6 +60,10 @@
 
     <link rel="stylesheet" href="{{asset('assets/vendor/css/pages/app-academy-details.css')}}" />
 
+    <!-- FilePond CSS -->
+    <link href="https://unpkg.com/filepond@^4/dist/filepond.css" rel="stylesheet" />
+    <link href="https://unpkg.com/filepond-plugin-image-preview/dist/filepond-plugin-image-preview.css" rel="stylesheet" />
+
     <!-- Helpers -->
     <script src="{{asset('assets/vendor/js/helpers.js')}}"></script>
     <!--! Template customizer & Theme config files MUST be included after core stylesheets and helpers.js in the <head> section -->
@@ -121,6 +125,11 @@
     <script src="{{asset('assets/vendor/libs/@form-validation/popular.js')}}"></script>
     <script src="{{asset('assets/vendor/libs/@form-validation/bootstrap5.js')}}"></script>
     <script src="{{asset('assets/vendor/libs/@form-validation/auto-focus.js')}}"></script>
+
+    <!-- FilePond Scripts -->
+    <script src="https://unpkg.com/filepond-plugin-image-preview/dist/filepond-plugin-image-preview.js"></script>
+    <script src="https://unpkg.com/filepond-plugin-file-validate-type/dist/filepond-plugin-file-validate-type.js"></script>
+    <script src="https://unpkg.com/filepond@^4/dist/filepond.js"></script>
 
     <!-- Main JS -->
     <script src="{{asset('assets/js/main.js')}}"></script>

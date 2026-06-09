@@ -109,6 +109,33 @@ class MenuSeeder extends Seeder
             'status'             => '1',
             'sort'               => '3',
         ]);
+
+        Menu::create([
+            'nama_menu'          => 'Brand',
+            'permission_group_id'=> 9,
+            'href'               => '/brand',
+            'status'             => '1',
+            'icon'               => 'ri-price-tag-3-line',
+            'sort'               => '3',
+        ]);
+
+        Menu::create([
+            'nama_menu'          => 'Vehicle Category',
+            'permission_group_id'=> 10,
+            'href'               => '/vehicle_categories',
+            'status'             => '1',
+            'icon'               => 'ri-apps-2-line',
+            'sort'               => '4',
+        ]);
+
+        Menu::create([
+            'nama_menu'          => 'Vehicle',
+            'permission_group_id'=> 11,
+            'href'               => '/vehicle',
+            'status'             => '1',
+            'icon'               => 'ri-car-line',
+            'sort'               => '5',
+        ]);
         
     }
 }

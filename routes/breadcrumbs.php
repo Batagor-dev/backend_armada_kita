@@ -218,3 +218,70 @@ Breadcrumbs::for('article.show', function (BreadcrumbTrail $trail, $article) {
 });
 
 // **************************** END ARTICLE ***************************
+
+// **************************** BRAND ***************************
+
+// Home > Brand
+Breadcrumbs::for('brand.index', function (BreadcrumbTrail $trail) {
+    $trail->parent('dashboard');
+    $trail->push('Brand', route('brand.index'));
+});
+
+// Home > Brand > [Update]
+Breadcrumbs::for('brand.edit', function (BreadcrumbTrail $trail, $brand) {
+    $trail->parent('brand.index');
+    $trail->push('Update [' . $brand->name . ']', route('brand.edit', $brand));
+});
+
+// Home > Brand > Create
+Breadcrumbs::for('brand.create', function (BreadcrumbTrail $trail) {
+    $trail->parent('brand.index');
+    $trail->push('Create', route('brand.create'));
+});
+
+
+// **************************** END BRAND ***************************
+
+// **************************** VEHICLE CATEGORY ***************************
+
+// Home > Vehicle Category
+Breadcrumbs::for('vehicle_categories.index', function (BreadcrumbTrail $trail) {
+    $trail->parent('dashboard');
+    $trail->push('Vehicle Category', route('vehicle_categories.index'));
+});
+
+// Home > Vehicle Category > [Update]
+Breadcrumbs::for('vehicle_categories.edit', function (BreadcrumbTrail $trail, $vehicle_category) {
+    $trail->parent('vehicle_categories.index');
+    $trail->push('Update [' . $vehicle_category->name . ']', route('vehicle_categories.edit', $vehicle_category));
+});
+
+// Home > Vehicle Category > Create
+Breadcrumbs::for('vehicle_categories.create', function (BreadcrumbTrail $trail) {
+    $trail->parent('vehicle_categories.index');
+    $trail->push('Create', route('vehicle_categories.create'));
+});
+
+// **************************** END VEHICLE CATEGORY ***************************
+
+// **************************** VEHICLE ***************************
+
+// Home > Vehicle
+Breadcrumbs::for('vehicle.index', function (BreadcrumbTrail $trail) {
+    $trail->parent('dashboard');
+    $trail->push('Vehicle', route('vehicle.index'));
+});
+
+// Home > Vehicle > [Update]
+Breadcrumbs::for('vehicle.edit', function (BreadcrumbTrail $trail, $vehicle) {
+    $trail->parent('vehicle.index');
+    $trail->push('Update [' . $vehicle->name . ']', route('vehicle.edit', $vehicle));
+});
+
+// Home > Vehicle > Create
+Breadcrumbs::for('vehicle.create', function (BreadcrumbTrail $trail) {
+    $trail->parent('vehicle.index');
+    $trail->push('Create', route('vehicle.create'));
+});
+
+// **************************** END VEHICLE ***************************
