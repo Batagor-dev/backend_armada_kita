@@ -44,11 +44,11 @@ class Vehicles extends Model
     {
         $primary = $this->images()->where('is_primary', true)->first();
         if ($primary) {
-            return asset('storage/' . $primary->image);
+            return $primary->image;
         }
         $first = $this->images()->first();
         if ($first) {
-            return asset('storage/' . $first->image);
+            return $first->image;
         }
         return asset('images/no-image.png');
     }

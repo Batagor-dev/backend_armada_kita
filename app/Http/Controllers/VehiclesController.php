@@ -57,9 +57,11 @@ class VehiclesController extends Controller
                 // Save to public storage disk
                 Storage::disk('public')->put($filename, $compressed);
 
+                $imageUrl = asset('storage/' . $filename);
+
                 // Create database record
                 $vehicle->images()->create([
-                    'image'      => $filename,
+                    'image'      => $imageUrl,
                     'sort_order' => $index,
                     'is_primary' => $index === 0, // Set first image as primary by default
                 ]);
@@ -114,9 +116,10 @@ class VehiclesController extends Controller
                 $compressed = $imageService->compress($file);
                 $filename = 'vehicles/' . uniqid() . '.jpg';
                 Storage::disk('public')->put($filename, $compressed);
+                $imageUrl = asset('storage/' . $filename);
 
                 $vehicle->images()->create([
-                    'image'      => $filename,
+                    'image'      => $imageUrl,
                     'sort_order' => $maxSortOrder + $index + 1,
                     'is_primary' => false,
                 ]);

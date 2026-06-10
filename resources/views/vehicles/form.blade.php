@@ -291,7 +291,7 @@
                                             @foreach($vehicle_data->images as $img)
                                                 <div class="col existing-img-container" id="img-container-{{ $img->id }}">
                                                     <div class="card h-100 position-relative border overflow-hidden">
-                                                        <img src="{{ asset('storage/' . $img->image) }}" class="card-img-top object-fit-cover" height="120">
+                                                        <img src="{{ $img->image }}" class="card-img-top object-fit-cover" height="120">
                                                         <div class="card-body p-2 text-center bg-light border-top">
                                                             <div class="form-check form-check-inline m-0">
                                                                 <input class="form-check-input" type="radio" name="primary_image_id" value="{{ $img->id }}" {{ $img->is_primary ? 'checked' : '' }}>

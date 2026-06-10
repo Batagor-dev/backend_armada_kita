@@ -88,9 +88,16 @@ class BrandController extends Controller
         $data = $request->all();
 
         if ($request->hasFile('image')) {
-            // hapus gambar lama (biar gak numpuk)
+
             if ($brand->image) {
-                Storage::disk('public')->delete($brand->image);
+
+                $oldPath = str_replace(
+                    asset('storage') . '/',
+                    '',
+                    $brand->image
+                );
+
+                Storage::disk('public')->delete($oldPath);
             }
 
             $file = $request->file('image');
@@ -101,7 +108,7 @@ class BrandController extends Controller
 
             Storage::disk('public')->put($filename, $compressed);
 
-            $data['image'] = $filename;
+            $data['image'] = asset('storage/' . $filename);
         }
 
         $brand->update($data);
